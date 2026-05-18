@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Vijay! 👋
 
-<!--
-**vijayvenkatesan005/vijayvenkatesan005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Software Engineer specializing in Machine Learning Operations (MLOps) and AI Infrastructure. I focus on designing and building the scalable infrastructure, data pipelines, and orchestration systems required to power complex machine learning workloads and serve AI models efficiently.
 
-Here are some ideas to get you started:
+## 🛠️ Core Tech Stack & Skills
+* **MLOps & AI Infrastructure:** End-to-End Data Pipelines, Model Serving, GPU Orchestration (Slurm, Kubernetes), Docker
+* **Core Engineering:** Python, Linux, SQL, Algorithms & Data Structures
+* **Frameworks & Frameworks:** LangChain, FAISS, PyTorch, Hugging Face
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Key Technical Expertise
+* 🏗️ **AI Workloads & Pipelines:** Building reliable infrastructure to automate data ingestion, preprocessing, and model evaluation pipelines.
+* 🧠 **LLM Fine-Tuning:** Hands-on experience fine-tuning large language models (including **LLaMA** and **BERT**) for sequence-to-sequence (seq2seq) and sequence classification tasks.
+* ⚡ **Performance & Optimization:** Crafting clean low-level designs and leveraging solid data structures to optimize model inference and backend systems.
+
+## 📬 Connect with Me
+* 💼 LinkedIn: https://www.linkedin.com/in/vijay-s-venkatesan/
+* 📧 Email: vijay.venkatesan.2022@gmail.com
